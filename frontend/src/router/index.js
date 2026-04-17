@@ -44,8 +44,9 @@ const routes = [
     children: [
       { path: '',          redirect: '/customer/dashboard' },
       { path: 'dashboard', name: 'CustomerDashboard', component: () => import('@/views/customer/CustomerDashboardView.vue') },
+      { path: 'queue',     name: 'CustomerQueue',     component: () => import('@/views/customer/CustomerQueueView.vue') },
       { path: 'projects',  name: 'CustomerProjects',  component: () => import('@/views/customer/CustomerDashboardView.vue') },
-      { path: 'qa/:id',    name: 'CustomerQA',        component: () => import('@/views/customer/CustomerQAView.vue') },
+      { path: 'qa/:id',    name: 'CustomerQADetail',  component: () => import('@/views/customer/CustomerQADetailView.vue') },
     ]
   },
 
